@@ -1,0 +1,29 @@
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+  margin: 20px auto;
+}
+
+.btn {
+  text-decoration: none;     
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.prev {
+  background-color: #ddd;
+  color: #333;
+}
+
+.next {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
